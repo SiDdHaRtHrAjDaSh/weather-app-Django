@@ -1,0 +1,476 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(218, 218, 218);
+    width: 1519px;
+}
+
+.weatherForm {
+    width: 100%;
+    position: relative;
+    height: 600px;
+
+}
+sup{
+    color: red;
+}
+
+.weatherFormContainer {
+    margin-top: 70px;
+    background-color: white;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40%;
+}
+
+#formBanner {
+    height: 120px;
+    background-image: url("/static/Images/banner.jpg");
+    background-size: cover;
+}
+
+#heading,
+#tagline {
+    box-sizing: border-box;
+    margin: 0px;
+    padding-top: 20px;
+    padding-left: 20px;
+    font-size: 2em;
+}
+
+#tagline {
+    padding-top: 10px;
+    font-size: 1.2em;
+}
+
+.form {
+    height: 350px;
+}
+
+.streetName {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 20px;
+}
+
+.street,
+.city {
+    margin-top: 10px;
+    width: 100%;
+    height: 20px;
+}
+
+.cityName,
+.stateName {
+    box-sizing: border-box;
+    width: 50%;
+    float: left;
+    padding: 20px;
+}
+
+.city,
+.state {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.state {
+    height: 30px;
+}
+
+hr {
+    width: 93%;
+}
+
+label {
+    color: #27055d;
+}
+
+.autodetect {
+    width: 100%;
+    padding: 20px;
+}
+
+.submit,
+.clear {
+    width: 90px;
+    height: 45px;
+    color: white;
+    margin-top: 30px;
+    border: 0px;
+}
+
+.submit {
+    background-color: rgb(23, 23, 137);
+}
+
+.clear {
+    background-color: orange;
+}
+
+.section2 {
+    display: none;
+    width: 100%;
+    height: 500px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.section2Container {
+    position: absolute;
+    width: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+img {
+    height: 50px;
+    width: 50px;
+}
+
+.location {
+    padding: 30px;
+    margin: 0px;
+    font-size: 1.7em;
+    color: #27055d;
+    padding-bottom: 0px;
+}
+
+.forecastcontainer {
+    width: 100%;
+    height: 200px;
+
+}
+
+.forecasticon {
+    height: 150px;
+    width: 150px;
+}
+
+#forecast {
+    font-size: 1.6em;
+    text-align: center;
+
+}
+
+#forecastgrid {
+    box-sizing: border-box;
+    padding: 30px;
+    width: 30%;
+    height: 150px;
+    float: left;
+}
+
+#temperaturegrid {
+    box-sizing: border-box;
+    float: left;
+    width: 70%;
+    text-align: center;
+}
+
+.temperature {
+    font-size: 9em;
+    color: rgb(100, 100, 100);
+}
+
+.attributeGrid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    align-content: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section3 {
+    display: none;
+    margin-top: 40px;
+    height: 500px;
+    width: 100%;
+    position: relative;
+}
+
+.section3container {
+    width: 80%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+table {
+    text-align: center;
+    width: 100%;
+    border: none;
+    border-spacing: 0px 10px;
+    padding: 0px;
+}
+
+th {
+    border-left: none;
+    border-right: none;
+    background-color: #4564a3;
+    height: 40px;
+    padding: 0px;
+    color: #272727;
+    font-weight: 500;
+
+
+}
+
+td {
+    background-color: white;
+    height: 80px;
+    padding: 0px;
+}
+
+td.date {
+    width: 300px;
+}
+
+.forecastEntry {
+    width: 350px;
+    position: relative;
+    align-items: center;
+}
+
+.forecastEntryContainer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+.dailyforecasticon {
+    float: left;
+    width: 60px;
+    height: 60px;
+}
+
+.dailyforecast {
+
+    float: left;
+    padding-left: 10px;
+    height: 60px;
+    text-align: center;
+    line-height: 60px;
+}
+
+.forecasttable {
+    text-align: center;
+}
+
+.section4 {
+    width: 100%;
+    height: 650px;
+    position: relative;
+    box-sizing: border-box;
+    display: none;
+
+}
+
+.heading1 {
+    font-size: 3em;
+    background: transparent;
+    text-align: center;
+}
+
+.section4Container {
+    position: absolute;
+
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40%;
+    height: 500px;
+
+}
+
+.selContainer {
+
+    box-sizing: border-box;
+    background-image: linear-gradient(rgb(255, 255, 255), rgb(62, 59, 110));
+    width: 100%;
+    height: 460px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+
+
+}
+
+.sectionError {
+    position: relative;
+    display: none;
+
+}
+
+.errorSectionContainer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 36px;
+    text-align: center;
+    background-color: white;
+    width: 40%;
+}
+
+.errorMessage {
+    margin: 5px;
+
+}
+
+.selIcon {
+    height: 130px;
+    width: 130px;
+}
+
+.selContainer1 {
+    float: left;
+    width: 70%;
+    height: 200px;
+    padding: 20px;
+    box-sizing: border-box;
+
+}
+
+.selRow {
+    height: 20px;
+}
+
+.selTable {
+    background-color: rgb(0, 0, 0, 0);
+    border-spacing: 4px;
+    background: transparent;
+}
+
+.selAttribute {
+    height: 20px;
+    text-align: right;
+    width: 60%;
+    background: transparent;
+    color: white;
+    font-size: 1.2em;
+}
+
+.selValue {
+    height: 20px;
+    text-align: left;
+    width: 40%;
+    background: transparent;
+    color: white;
+    font-size: 1.2em;
+}
+
+.selContainer2 {
+    float: left;
+    width: 30%;
+    height: 200px;
+    box-sizing: border-box;
+    padding-top: 20px;
+
+}
+
+.selDate {
+    color: #252b4b;
+    margin: 7px;
+    font-size: 1.8em;
+}
+
+.selForecast {
+    color: #171c38;
+    margin: 3px;
+    font-size: 1.8em;
+
+}
+
+.selTemp {
+    font-weight: 500;
+    color: #171c38;
+    margin: 3px;
+    font-size: 2em;
+
+}
+
+.attribute {
+    text-align: right;
+}
+
+.attributeValue {
+    text-align: left;
+}
+
+.section5 {
+    position: relative;
+    display: none;
+}
+
+.section5Container {
+    width: 100%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+.chartButtonContainer {
+    text-align: center;
+
+}
+
+.chartButton {
+    border: 0px;
+    background-color: rgb(0, 0, 0, 0);
+    background: url('../Images/point-down-512.png') no-repeat center center/cover;
+    height: 70px;
+    width: 70px;
+}
+
+
+.highcharts-figure,
+.highcharts-data-table table {
+    min-width: 310px;
+    max-width: 800px;
+    margin: 1em auto;
+}
+
+#container {
+    height: 400px;
+}
+
+.highcharts-data-table table {
+    font-family: Verdana, sans-serif;
+    border-collapse: collapse;
+    border: 1px solid #ebebeb;
+    margin: 10px auto;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.highcharts-data-table caption {
+    padding: 1em 0;
+    font-size: 1.2em;
+    color: #555;
+}
+
+.highcharts-data-table th {
+    font-weight: 600;
+    padding: 0.5em;
+}
+
+.highcharts-data-table td,
+.highcharts-data-table th,
+.highcharts-data-table caption {
+    padding: 0.5em;
+}
+
+.highcharts-data-table thead tr,
+.highcharts-data-table tr:nth-child(even) {
+    background: #f8f8f8;
+}
+
+.highcharts-data-table tr:hover {
+    background: #f1f7ff;
+}

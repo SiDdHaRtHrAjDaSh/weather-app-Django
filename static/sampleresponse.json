@@ -1,0 +1,178 @@
+{
+  "data": {
+    "timelines": [
+      {
+        "timestep": "1d",
+        "endTime": "2024-10-04T03:00:00-07:00",
+        "startTime": "2024-09-28T03:00:00-07:00",
+        "intervals": [
+          {
+            "startTime": "2024-09-28T03:00:00-07:00",
+            "values": {
+              "cloudCover": 100,
+              "humidity": 100,
+              "moonPhase": 7,
+              "precipitationProbability": 0,
+              "precipitationType": 0,
+              "pressureSeaLevel": 30.09,
+              "sunriseTime": "2024-09-28T10:38:00Z",
+              "sunsetTime": "2024-09-28T22:30:00Z",
+              "temperature": 65.64,
+              "temperatureApparent": 65.64,
+              "temperatureMax": 65.64,
+              "temperatureMin": 56.08,
+              "uvIndex": 4,
+              "visibility": 9.86,
+              "weatherCode": 1001,
+              "windDirection": 54.52,
+              "windSpeed": 10.77
+            }
+          },
+          {
+            "startTime": "2024-09-29T03:00:00-07:00",
+            "values": {
+              "cloudCover": 100,
+              "humidity": 91.53,
+              "moonPhase": 7,
+              "precipitationProbability": 0,
+              "precipitationType": 0,
+              "pressureSeaLevel": 30.11,
+              "sunriseTime": "2024-09-29T10:39:00Z",
+              "sunsetTime": "2024-09-29T22:29:00Z",
+              "temperature": 63.57,
+              "temperatureApparent": 63.57,
+              "temperatureMax": 63.57,
+              "temperatureMin": 52.62,
+              "uvIndex": 2,
+              "visibility": 9.94,
+              "weatherCode": 1001,
+              "windDirection": 100.65,
+              "windSpeed": 6.67
+            }
+          },
+          {
+            "startTime": "2024-09-30T03:00:00-07:00",
+            "values": {
+              "cloudCover": 100,
+              "humidity": 99.8,
+              "moonPhase": 7,
+              "precipitationProbability": 0,
+              "precipitationType": 0,
+              "pressureSeaLevel": 30.12,
+              "sunriseTime": "2024-09-30T10:40:00Z",
+              "sunsetTime": "2024-09-30T22:27:00Z",
+              "temperature": 66.91,
+              "temperatureApparent": 66.91,
+              "temperatureMax": 66.91,
+              "temperatureMin": 53.12,
+              "uvIndex": 4,
+              "visibility": 9.94,
+              "weatherCode": 1001,
+              "windDirection": 137.56,
+              "windSpeed": 7.12
+            }
+          },
+          {
+            "startTime": "2024-10-01T03:00:00-07:00",
+            "values": {
+              "cloudCover": 100,
+              "humidity": 95.09,
+              "moonPhase": 7,
+              "precipitationProbability": 5,
+              "precipitationType": 1,
+              "pressureSeaLevel": 30.1,
+              "sunriseTime": "2024-10-01T10:41:00Z",
+              "sunsetTime": "2024-10-01T22:25:00Z",
+              "temperature": 63.46,
+              "temperatureApparent": 63.46,
+              "temperatureMax": 63.46,
+              "temperatureMin": 56.79,
+              "uvIndex": 3,
+              "visibility": 13.31,
+              "weatherCode": 1001,
+              "windDirection": 79.96,
+              "windSpeed": 13.73
+            }
+          },
+          {
+            "startTime": "2024-10-02T03:00:00-07:00",
+            "values": {
+              "cloudCover": 100,
+              "humidity": 84.42,
+              "moonPhase": 5,
+              "precipitationProbability": 5,
+              "precipitationType": 1,
+              "pressureSeaLevel": 30.01,
+              "sunriseTime": "2024-10-02T10:42:00Z",
+              "sunsetTime": "2024-10-02T22:23:00Z",
+              "temperature": 62.61,
+              "temperatureApparent": 62.61,
+              "temperatureMax": 62.61,
+              "temperatureMin": 56.41,
+              "uvIndex": 2,
+              "visibility": 15,
+              "weatherCode": 1001,
+              "windDirection": 85.35,
+              "windSpeed": 9.53
+            }
+          },
+          {
+            "startTime": "2024-10-03T03:00:00-07:00",
+            "values": {
+              "cloudCover": 66.75,
+              "humidity": 86.98,
+              "moonPhase": 0,
+              "precipitationProbability": 0,
+              "precipitationType": 0,
+              "pressureSeaLevel": 30.18,
+              "sunriseTime": "2024-10-03T10:43:00Z",
+              "sunsetTime": "2024-10-03T22:22:00Z",
+              "temperature": 63.89,
+              "temperatureApparent": 63.89,
+              "temperatureMax": 63.89,
+              "temperatureMin": 55.35,
+              "uvIndex": 0,
+              "visibility": 15,
+              "weatherCode": 1000,
+              "windDirection": 162.3,
+              "windSpeed": 7.66
+            }
+          },
+          {
+            "startTime": "2024-10-04T03:00:00-07:00",
+            "values": {
+              "cloudCover": 25.16,
+              "humidity": 72.27,
+              "moonPhase": 0,
+              "precipitationProbability": 0,
+              "precipitationType": 0,
+              "pressureSeaLevel": 30.24,
+              "sunriseTime": "2024-10-04T10:44:00Z",
+              "sunsetTime": "2024-10-04T22:20:00Z",
+              "temperature": 73.75,
+              "temperatureApparent": 73.75,
+              "temperatureMax": 73.75,
+              "temperatureMin": 56.63,
+              "visibility": 15,
+              "weatherCode": 1000,
+              "windDirection": 198.77,
+              "windSpeed": 7.78
+            }
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "code": 246001,
+        "type": "Time Bounded Field",
+        "message": "The following field is not supported for a time range: 'uvIndex'",
+        "meta": {
+          "field": "uvIndex",
+          "from": "2024-09-28T01:30:00-07:00",
+          "to": "2024-10-03T07:31:00-07:00"
+        }
+      }
+    ]
+  }
+}
