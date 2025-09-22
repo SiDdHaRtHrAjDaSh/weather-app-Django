@@ -3,9 +3,9 @@ from flask_cors import CORS
 import requests
 import json
 
-GoogleApiKey = "AIzaSyBnMrVRvk8KfRdGEbb-cmekg3I4xBxpi8U"
-TmrwApiKey = "2PR8zhsWjtFqHrO6O92ImN9Qo0DsiUHn"
-#TmrwApiKey = "smn88a7JYHBKCuUs261gSfML1bjXabvu"
+GoogleApiKey = ""
+TmrwApiKey = ""
+#TmrwApiKey = ""
 
 weatherCodes = {
     "0": {
